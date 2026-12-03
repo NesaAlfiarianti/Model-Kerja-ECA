@@ -1,0 +1,23 @@
+﻿{
+  "framework": "AI-SDRF",
+  "version": "2.0",
+  "activeMode": "UNSET",
+  "allowedModes": ["DEV", "SKRIPSI", "UNSET"],
+  "pursuitGuardEnabled": true,
+  "strictToolGuardEnabled": true,
+  "modeRules": {
+    "DEV": {
+      "focus": "Seluruh perancangan dan pengembangan perangkat lunak (stack-agnostic: Web, API, Mobile, Desktop, PWA, AI/IoT)",
+      "allowedSkills": ["system-analyst", "database-engineer", "ui-ux-designer", "security-analyst"],
+      "forbiddenActivities": ["penulisan bab skripsi", "kajian literatur akademik", "penyusunan instrumen penelitian", "bahan sidang/sempro"]
+    },
+    "SKRIPSI": {
+      "focus": "Seluruh aktivitas penelitian dan penyusunan skripsi mahasiswa (Topik, Bab 1-3, Sempro, Metodologi, Analisis Data, Bab 4-5, Sidang, Revisi)",
+      "allowedSkills": ["thesis-research-companion", "research-data-analyst"],
+      "forbiddenActivities": ["coding fitur aplikasi", "modifikasi kode produksi", "deployment server"]
+    }
+  },
+  "goals": [],
+  "lastUpdated": "2026-12-01T21:35:00+07:00",
+  "notes": "Set activeMode to 'DEV' or 'SKRIPSI' and define measurable goals in PROJECT_GOALS.md before starting execution."
+}
